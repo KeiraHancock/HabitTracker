@@ -50,3 +50,4 @@ curl http://localhost:8080/api/habits
 See /docs for screenshots of POST/GET/PUT/DELETE
 
 ## Author: Keira Hancock - SD-13# HabitTracker
+# HabitTracker
